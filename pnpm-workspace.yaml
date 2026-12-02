@@ -28,7 +28,7 @@ overrides:
   js-yaml@4: 4.3.2
   serialize-javascript: ^7.0.3
   sharp@<0.35.4: ^0.35.4
-  tar: ^7.5.16
+  tar: '>=8.0.4 <9.0.0'
   tmp: ^0.2.7
   # TypeScript 7 has no JS API yet, so every `typescript` import gets the 6.0
   # wrapper, like the root's own dependency. Without this, optional peers in
