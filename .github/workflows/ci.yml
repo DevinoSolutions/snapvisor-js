@@ -184,6 +184,11 @@ jobs:
       - name: Test
         run: npm run test
 
+      # `test` depends on `build`, so dist/ exists here: check that the CJS and ESM
+      # entries of the packages with a hand-written index.cjs expose the same names.
+      - name: Check dist entries (CJS + ESM)
+        run: npm run check-dist-entries
+
   e2e-core:
     needs: changes
     if: needs.changes.outputs.e2e_core == 'true'
