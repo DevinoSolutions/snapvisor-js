@@ -2,5 +2,6 @@
   "testEnvironment": "jest-environment-node",
   "transform": {},
   "preset": "jest-puppeteer",
-  "runner": "jest-light-runner"
+  "runner": "jest-light-runner",
+  "testPathIgnorePatterns": ["/node_modules/", "<rootDir>/src/"]
 }
