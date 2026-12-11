@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.10.2](https://github.com/DevinoSolutions/snapvisor-js/compare/%40snapvisor%2Fwebdriverio%400.10.1...%40snapvisor%2Fwebdriverio%400.10.2) (2026-12-11)
+
+### Bug Fixes
+
+* export snapvisorScreenshot and snapvisorAriaSnapshot from the CommonJS entries ([#30](https://github.com/DevinoSolutions/snapvisor-js/issues/30)) ([7e0b2c8](https://github.com/DevinoSolutions/snapvisor-js/commit/7e0b2c8a59c5903d1fad530fd7288cf91b0a820b))
+
+
 ## [0.10.1](https://github.com/DevinoSolutions/snapvisor-js/compare/%40snapvisor%2Fwebdriverio%400.10.0...%40snapvisor%2Fwebdriverio%400.10.1) (2026-11-27)
 
 **Note:** Version bump only for package @snapvisor/webdriverio
