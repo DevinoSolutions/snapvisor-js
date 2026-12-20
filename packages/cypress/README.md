@@ -14,6 +14,8 @@ Visit the [Cypress SDK documentation](https://snapvisor.io/docs/sdks) for guides
 npm install --save-dev @snapvisor/cypress
 ```
 
+Supports Cypress 12 up to 16 (peer range `cypress >=12 <17`). The e2e suite in this repo runs against Cypress 16.
+
 ## Usage
 
 Register the Snapvisor task in your Cypress config:
