@@ -10,6 +10,9 @@ env:
   TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
   TURBO_TEAM: ${{ vars.TURBO_TEAM }}
 
+permissions:
+  contents: read
+
 jobs:
   # Classify the changed files once, so the nine per-package e2e jobs below can
   # skip themselves when their package was not touched. Filter keys use
@@ -39,7 +42,7 @@ jobs:
 
       - name: Classify changed files
         id: filter
-        uses: dorny/paths-filter@v4
+        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4
         with:
           filters: |
             e2e_core:
