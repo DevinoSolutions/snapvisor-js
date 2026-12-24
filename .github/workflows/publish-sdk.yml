@@ -6,6 +6,9 @@ name: Publish npm placeholder
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -26,6 +29,6 @@ jobs:
           registry-url: https://registry.npmjs.org
 
       # Trusted publishing requires npm >= 11.5.1; setup-node ships an older npm.
-      - run: npm install -g npm@latest
+      - run: npm install -g npm@11.21.3
 
       - run: npm publish --access public

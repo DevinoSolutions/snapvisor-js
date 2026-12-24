@@ -14,8 +14,7 @@ on:
           - from-package
 
 permissions:
-  contents: write
-  id-token: write
+  contents: read
 
 env:
   TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
@@ -25,6 +24,10 @@ jobs:
   release:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # lerna versions, tags, pushes and publishes in one command, so this job needs both grants.
+    permissions:
+      contents: write # lerna pushes the version commit and tags and creates the GitHub release
+      id-token: write # npm trusted publishing (OIDC)
 
     steps:
       - name: Checkout
